@@ -50,8 +50,8 @@ const workCreatives = [
   const categories = [
     ['social', 'Social Media'],
     ['campaigns', 'Creatives'],
-    ['brand', 'Campaigns'],
-    ['copywriting', 'Copywriting'],
+    ['brand', 'Brand Campaigns'],
+    ['copywriting', 'Campaigns'],
   ];
   const section = document.getElementById('work');
   const deck = document.getElementById('work-categories');
