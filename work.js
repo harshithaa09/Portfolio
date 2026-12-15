@@ -49,8 +49,8 @@ const workCreatives = [
 (() => {
   const categories = [
     ['social', 'Social Media'],
-    ['campaigns', 'Campaigns'],
-    ['brand', 'Brand Creatives'],
+    ['campaigns', 'Creatives'],
+    ['brand', 'Campaigns'],
     ['copywriting', 'Copywriting'],
   ];
   const section = document.getElementById('work');
